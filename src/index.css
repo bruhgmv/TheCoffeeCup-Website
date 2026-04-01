@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter Tight", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Inter Tight", sans-serif;
+  
+  --color-coffee-brown: #4B3B2B;
+  --color-rust: #D87C5A;
+  --color-cream: #F3EBDD;
+  --color-charcoal: #2E2E2E;
+  --color-off-white: #FFFDF9;
+}
+
+@font-face {
+    font-family: "Inter Tight";
+    src: url(https://assets.awwwards.com/assets/fonts/inter-tight/InterTight-VariableFont_wght.ttf) format("truetype");
+    font-weight: 100 900;
+}
+
+:root {
+    --font-1: "Inter Tight", sans-serif;
+    --bg-primary: #FFFDF9;
+    --color-primary: #2E2E2E;
+    --text-size-primary: 14px;
+}
+
+html {
+    /* scroll-behavior: smooth; */
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-1);
+    font-size: var(--text-size-primary);
+    background: var(--bg-primary);
+    color: var(--color-primary);
+    line-height: 1.6;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F3EBDD;
+}
+::-webkit-scrollbar-thumb {
+  background: #4B3B2B;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D87C5A;
+}

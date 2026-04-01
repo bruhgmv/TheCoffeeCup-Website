@@ -1,0 +1,5 @@
+{
+  "name": "The Coffee Cup",
+  "description": "Cozy café & continental kitchen in Sainikpuri, serving delicious coffee and comfort food all day long.",
+  "requestFramePermissions": ["geolocation"]
+}
